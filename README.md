@@ -8,3 +8,5 @@ Home labs are essentially normal people creating a environment that replicates I
 1.) https://distrosea.com/ - Test linux distros without having to download them
 2.) https://selfh.st/apps/ - Services that you can run on your home lab
 3.) https://community-scripts.org/ - Download services you want on your home lab with one command line
+4.) https://opensourcealternative.to/
+5.) 
